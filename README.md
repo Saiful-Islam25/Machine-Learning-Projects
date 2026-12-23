@@ -103,13 +103,19 @@ Through this project, I gained practical experience in:
 - Connecting theoretical knowledge with practical business problems.
 - Understanding how data analysis can support real business decisions.
 
-Future Scope
+Future Work
 
-The current project provided a foundation for analyzing bookshop business data and exploring predictive insights.
+- Enhanced Forecasting Models: Incorporate advanced models like XGBoost, LightGBM, or LSTM to improve prediction accuracy and handle complex patterns.
 
-As a future improvement, I would like to develop it into a complete application that brings all the analysis and prediction features together in one platform.
+- Incorporate External Factors: Include promotions, holidays, competitor pricing, and economic indicators as additional features to improve predictions.
 
-The application could help bookshop owners monitor business performance, explore customer behavior, understand profitability, predict future sales, and make better data-driven decisions.
+- Real-Time Dashboard: Develop a live interactive dashboard for monitoring sales, profit, and customer behavior.
+
+- Customer Segmentation Refinement: Apply dynamic clustering and behavior-based segmentation for personalized marketing strategies.
+
+- Profit Optimization: Integrate inventory, pricing, and discount strategies with machine learning forecasts for better decision-making.
+
+- Predictive Maintenance: Extend the system to detect supply chain or operational bottlenecks using predictive analytics.
 
 Project Purpose
 
